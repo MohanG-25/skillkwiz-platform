@@ -1,0 +1,6 @@
+Dummy Blog Download
+
+This is a sample TEXT file used for testing the blog download functionality.
+
+SkillKwiz
+www.skillkwiz.com
