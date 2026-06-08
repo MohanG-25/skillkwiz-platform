@@ -155,7 +155,7 @@ export default function HomePage() {
     //   </div>
     // </div>
 
-    <div className="bg-white relative overflow-y-hidden " style={{ zIndex: -1 }}>
+    <div className="bg-white relative overflow-y-hidden ">
         <LetterCarousel />
         <AuthenticateSkillsSection />
         <WhyChooseSection />
